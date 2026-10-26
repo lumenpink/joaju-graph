@@ -13,7 +13,10 @@ fn test_render_svg_flowchart() {
     assert!(svg.contains("Início"), "Must contain node A label");
     assert!(svg.contains("Decisão"), "Must contain node B label");
     assert!(svg.contains("Banco"), "Must contain node C label");
-    assert!(svg.contains("polygon"), "Must contain polygon for diamond shape");
+    assert!(
+        svg.contains("polygon"),
+        "Must contain polygon for diamond shape"
+    );
     assert!(svg.contains("Sim"), "Must contain edge label");
 }
 
