@@ -26,7 +26,9 @@ fn main() {
         None => {
             use std::io::Read;
             let mut buf = String::new();
-            std::io::stdin().read_to_string(&mut buf).expect("Failed to read stdin");
+            std::io::stdin()
+                .read_to_string(&mut buf)
+                .expect("Failed to read stdin");
             buf
         }
     };
