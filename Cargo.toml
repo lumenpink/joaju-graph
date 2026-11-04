@@ -1,6 +1,6 @@
 [package]
 name = "joaju-graph"
-version = "0.1.0-dev.29+20261104.69ff547"
+version = "0.1.0-dev.30+20261104.8c05bb4"
 edition = "2021"
 description = "Connected graphs, flowcharts, UML and cloud architecture diagrams for Typst and SVG in Rust"
 license = "Apache-2.0"
