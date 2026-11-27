@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "slug": "joaju-graph",
+  "title": "Joaju Graph",
+  "site_type": "lib",
+  "tagline": "Grafo de conhecimento e links bidirecionais do ecossistema Joaju",
+  "summary": "Biblioteca Rust/WebAssembly para indexação e visualização de grafos de notas no Joaju.",
+  "abstract": "O joaju-graph calcula topologia de backlinks, clusters e layout de grafos para bases de conhecimento em Markdown do Joaju.",
+  "tags": ["joaju", "graph", "rust", "wasm", "knowledge-base"],
+  "icon": "🕸️",
+  "theme": { "bg_color": "#1e1e2e", "accent_color": "#89b4fa" }
+}
